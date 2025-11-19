@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\alunoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\alunoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|c:\\users\\willi\\onedrive\\\u00E1rea de trabalho\\alunosapi\\alunoapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F873C0F-223A-4846-9F0B-9E1A56F0F713}|AlunoAPi\\AlunoAPi.csproj|solutionrelative:alunoapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\appsettings.json",
+              "RelativeDocumentMoniker": "AlunoAPi\\appsettings.json",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\appsettings.json",
+              "RelativeToolTip": "AlunoAPi\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T19:22:45.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Program.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Program.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Program.cs",
+              "RelativeToolTip": "AlunoAPi\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:16:23.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlunoAPi.csproj",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\AlunoAPi.csproj",
+              "RelativeDocumentMoniker": "AlunoAPi\\AlunoAPi.csproj",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\AlunoAPi.csproj",
+              "RelativeToolTip": "AlunoAPi\\AlunoAPi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T19:15:36.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Models\\Aluno.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Models\\Aluno.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Models\\Aluno.cs",
+              "RelativeToolTip": "AlunoAPi\\Models\\Aluno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:14:46.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "AlunoAPi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:14:22.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AlunoAPi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:14:34.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AlunosController.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Controllers\\AlunosController.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Controllers\\AlunosController.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Controllers\\AlunosController.cs",
+              "RelativeToolTip": "AlunoAPi\\Controllers\\AlunosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:14:31.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AlunoAPi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:14:41.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "AlunoAPi\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\\u00C1rea de Trabalho\\AlunosApi\\AlunoAPi\\Services\\TokenService.cs",
+              "RelativeToolTip": "AlunoAPi\\Services\\TokenService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:14:10.397Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 700,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
